@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Afogado no Gelo</title>
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <div id="app" class="game-container">
+        <div class="game-header">
+            <h1 id="title">O Afogado no Gelo</h1>
+        </div>
+        <div class="game-content">
+            <div id="scene-description" class="scene-description"></div>
+            <div id="choices-container" class="choices-container"></div>
+            <div id="status-panel" class="status-panel">
+                <div class="status-item">
+                    <span class="status-label">Dia</span>
+                    <span id="day-count" class="status-value">1</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Período</span>
+                    <span id="time-of-day" class="status-value">Dia</span>
+                </div>
+            </div>
+            <div id="menu-panel" class="menu-panel">
+                <button id="diary-btn" class="menu-btn">Diário</button>
+                <button id="save-btn" class="menu-btn">Salvar</button>
+                <button id="load-btn" class="menu-btn">Carregar</button>
+                <button id="new-game-btn" class="menu-btn">Novo Jogo</button>
+            </div>
+        </div>
+        <div id="modal-overlay" class="modal-overlay hidden"></div>
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <button class="modal-close" id="modal-close">&times;</button>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+    </div>
+    <script src="js/constants.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/entity.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/scenes_lake.js"></script>
+    <script src="js/scenes_ruins.js"></script>
+    <script src="js/scenes_endings.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>

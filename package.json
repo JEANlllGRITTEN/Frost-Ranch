@@ -1,0 +1,10 @@
+{
+  "name": "afogado-no-gelo",
+  "version": "1.0.0",
+  "description": "A narrative interactive game: O Afogado no Gelo",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --directory public"
+  },
+  "author": "JEANlllGRITTEN",
+  "license": "MIT"
+}
